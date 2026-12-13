@@ -1,11 +1,13 @@
 void main(){
 
-for (int i=1; i<=10;i++){
-  print("I am ok");
+myOuterloop : for (int i=1; i<=3;i++){
+  for(int j=1;j<=3;j++){
+    print("$i $j");
 
-  if(i==5){
-    break;
+  if (i==2 && j==2){
+    break myOuterloop;
   }
+    }
 }
 
 
