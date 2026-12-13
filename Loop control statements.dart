@@ -15,10 +15,8 @@ List planetList=["Mercury","Venus", "Mars","Earth"];
 var j=1;
 while (j<=10){
   if(j%2==1){
-  print (j);
-  }
-  j++;
-
+  print (j);   }
+   j++;
 }
 
 //Do While Loop
